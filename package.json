@@ -33,7 +33,7 @@
     "prettier": "3.10.2",
     "vite": "^8.4.2",
     "vite-plugin-vue-devtools": "^8.1.5",
-    "vue-eslint-parser": "^10.4.2"
+    "vue-eslint-parser": "^10.5.1"
   },
   "engines": {
     "node": "^22.18.0 || >=24.12.0"
