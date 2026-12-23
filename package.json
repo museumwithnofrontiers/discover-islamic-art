@@ -18,7 +18,7 @@
     "@fortawesome/vue-fontawesome": "^3.3.3",
     "@museumwnf/islamicart-data": "^1.0.89",
     "leaflet": "^1.9.4",
-    "marked": "^18.4.1",
+    "marked": "^18.4.2",
     "vue": "^3.5.47",
     "vue-router": "^5.7.1"
   },
